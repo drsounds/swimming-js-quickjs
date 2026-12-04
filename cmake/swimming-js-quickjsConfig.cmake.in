@@ -1,0 +1,9 @@
+@PACKAGE_INIT@
+
+include(CMakeFindDependencyMacro)
+if(NOT TARGET swimming-js::swimming-js)
+  find_dependency(swimming-js CONFIG)
+endif()
+find_dependency(qjs CONFIG)
+include("${CMAKE_CURRENT_LIST_DIR}/swimming-js-quickjsTargets.cmake")
+check_required_components(swimming-js-quickjs)

@@ -1,0 +1,19 @@
+{
+  "name": "swimming-js-quickjs",
+  "version": "0.1.0",
+  "description": "QuickJS backend for swimming-js",
+  "homepage": "https://github.com/drsounds/swimming-js-quickjs",
+  "license": "MIT",
+  "dependencies": [
+    {
+      "name": "vcpkg-cmake",
+      "host": true
+    },
+    {
+      "name": "vcpkg-cmake-config",
+      "host": true
+    },
+    "swimming-js",
+    "quickjs-ng"
+  ]
+}

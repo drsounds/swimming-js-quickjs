@@ -1,0 +1,4 @@
+swimming-js-quickjs provides a CMake package:
+
+  find_package(swimming-js-quickjs CONFIG REQUIRED)
+  target_link_libraries(main PRIVATE swimming-js-quickjs::swimming-js-quickjs)
